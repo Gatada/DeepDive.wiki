@@ -48,7 +48,7 @@ See also: [Gymnasium](https://gymnasium.farama.org/) Gymnasium is an open source
 1. Create a dumb Agent that randomly trades a single asset within the environment to test out the environment and the performance criteria
 1. Create a dumb Agent that buys and holds and rebalances a 60/40 portfolio of assets within the environment
 1. Introduce a less dumb Agent that uses a simple momentum strategy in its decision of Buy, Sell and Hold
-1. Introduce an Agent using a Neural Network (probably an LTSM although there are other NN architectures) and see how it performs relative to 3. 
+1. Introduce an Agent using a Neural Network (probably an LTSM although there are other NN architectures) and see how it performs relative to 3. & 4.
    * This is the hard bit! There are lots of resources on the web in this space. Adapting them and refining them to work with large chunks of time-series data will be non trivial.
    * I also this it is important to ensure the backtest tool can run in the cloud (maybe using Google Colab or Docker) so it can maximise the use of GPUs and TPUs for training
 1. Honestly evaluate if I have something, if not abandon the project.
