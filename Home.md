@@ -37,5 +37,6 @@ Another approach could be to use Reinforcement Learning. Where by one would buil
 
 ![Deep Reinforcement Learning](https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42005-021-00684-3/MediaObjects/42005_2021_684_Fig1_HTML.png)
 
+The reward function would be the investment return over the investment time horizon but would also factor in the volatility of returns. The best portfolio is the one with a highest return but with the least amount of risk.
 
  
