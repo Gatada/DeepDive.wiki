@@ -41,6 +41,6 @@ The valid actions are Buy, Sell or Hold a given asset. The best Agent is the one
 
 DRL and RL in general is a big field and there are lots of resources on the web. For an overview see: [Your Tube Reinforcement Learning](https://www.youtube.com/watch?v=0MNVhXEX9to&list=PLMrJAkhIeNNQe1JXNvaFvURxGY4gE9k74)
 
-also see: [Gymnasium](https://github.com/Farama-Foundation/Gymnasium) Gymnasium is an open source Python library for developing and comparing reinforcement learning algorithms by providing a standard API to communicate between learning algorithms and environments, as well as a standard set of environments compliant with that API.
+also see: [Gymnasium](https://gymnasium.farama.org/) Gymnasium is an open source Python library for developing and comparing reinforcement learning algorithms by providing a standard API to communicate between learning algorithms and environments, as well as a standard set of environments compliant with that API.
 
  
