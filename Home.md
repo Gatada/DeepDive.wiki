@@ -8,7 +8,7 @@ This repo has been set up to explore some technology ideas among like minded ind
 
 ### Overview
 
-Is it possible to outperform the market? My guess is not easily!
+Is it possible to outperform the market? My guess is not easily! I work in finance and have just completed an AI course. I have been self investing my savings through ISAs and SIPPs and my current strategy is to simply buy and hold a 60/40 portfolio. I would however like to see if I can outperform the market by building this backtest tool and then using it to make some investment decisions with a tiny subset of my ISA! The primary aim is not the loose too much money and learn a lot in the process.
 
 Modern Portfolio Theory (MPT) was developed by Harry Markowitz in the 1950s and at its heart is the concept of maximising returns of an investment portfolio while minimising risk for a given level of return. Diversification is a key principle of MPT, and it takes advantage of the fact that different assets have varying degrees of correlation with each other. During an economic downturn assets that have negative correlations help to reduce the impact to the overall portfolio. An example of a portfolio strategy that attempts to achieve this is [The Golden Butterfly](https://portfoliocharts.com/2016/04/18/the-theory-behind-the-golden-butterfly/). This strategy achieves diversification in the portfolio by holding 5 types of uncorrelated assets including 20% Gold, hence the name.
 
@@ -40,9 +40,5 @@ Another approach could be to use Reinforcement Learning. Where by one would buil
 ![Deep Reinforcement Learning](https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42005-021-00684-3/MediaObjects/42005_2021_684_Fig1_HTML.png)
 
 The reward function would be the investment return over the investment time horizon but would also factor in the volatility of returns. The best portfolio is the one with a highest return but with the least amount of risk. If there is a pattern in the data over the investment window and we pick the right observation points then the Agent will gradually learn this pattern. 
-
-### Why this idea?
-
-I work in finance and have just completed an AI course. I have been self investing my savings through ISAs and SIPPs and my current strategy is to simply buy and hold a 60/40 portfolio. I would however like to see if I can outperform the market by building this backtest tool and then using it to make some investment decisions with a tiny subset of my ISA! The primary aim is not the loose too much money and learn a lot in the process.
 
  
