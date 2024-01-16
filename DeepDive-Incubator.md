@@ -37,10 +37,21 @@ Another approach could be to use Reinforcement Learning. Where by one would buil
 
 ![Deep Reinforcement Learning](https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42005-021-00684-3/MediaObjects/42005_2021_684_Fig1_HTML.png)
 
-The valid actions are Buy, Sell or Hold a given asset. The best Agent is the one that maintains a portfolio with a highest return but with the least amount of risk. If there is a pattern in the data over the investment window and we pick the right observation points then the Agent's Neural Network will gradually learn this pattern.
+The valid _Actions_ are _Buy_, _Sell_ or _Hold_ a specific given asset. The best Agent is the one that maintains a portfolio with a highest return but with the least amount of risk. If there is a pattern in the data over the investment window and we pick the right observation points then the Agent's Neural Network will gradually learn this pattern.
 
 DRL and RL in general is a big field and there are lots of resources on the web. For an overview see: [Reinforcement Learning: Machine Learning Meets Control Theory](https://www.youtube.com/watch?v=0MNVhXEX9to&list=PLMrJAkhIeNNQe1JXNvaFvURxGY4gE9k74)
 
-also see: [Gymnasium](https://gymnasium.farama.org/) Gymnasium is an open source Python library for developing and comparing reinforcement learning algorithms by providing a standard API to communicate between learning algorithms and environments, as well as a standard set of environments compliant with that API.
+See also: [Gymnasium](https://gymnasium.farama.org/) Gymnasium is an open source Python library for developing and comparing reinforcement learning algorithms by providing a standard API to communicate between learning algorithms and environments, as well as a standard set of environments compliant with that API.
+
+### Next Steps?
+1. Create a stock trading Environment that implements the Gymnasium API
+1. Create a dumb Agent that randomly trades a single asset within the environment to test out the environment and the performance criteria
+1. Create a dumb Agent that buys and holds and rebalances a 60/40 portfolio of assets within the environment
+1. Introduce a less dumb Agent that uses a simple momentum strategy in its decision of Buy, Sell and Hold
+1. Introduce an Agent using a Neural Network (probably an LTSM) and see how it performs relative to 3. & 4.
+1. Ensure the backtest tool can run in the cloud (maybe using Google Colab) so it can maximise the use of GPUs and TPUs for training
+1. Honestly evaluate if I have something, if not abandon the project.
+
+
 
  
