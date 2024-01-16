@@ -4,7 +4,7 @@ This repo has been set up to explore some technology ideas among like minded ind
 
 ## 1) Chess Board Layout Recognition Tool 
 
-## 2) Trading Portfolio Backtesting with Deep Learning
+## 2) Trading Portfolio Backtesting Tool with Deep Learning
 
 ### Overview
 
