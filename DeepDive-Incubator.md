@@ -39,7 +39,7 @@ Another approach could be to use Reinforcement Learning. Where by one would buil
 
 The valid actions are Buy, Sell or Hold a given asset. The best Agent is the one that maintains a portfolio with a highest return but with the least amount of risk. If there is a pattern in the data over the investment window and we pick the right observation points then the Agent's Neural Network will gradually learn this pattern.
 
-DRL and RL in general is a big field and there are lots of resources on the web. For an overview see: [Your Tube Reinforcement Learning](https://www.youtube.com/watch?v=0MNVhXEX9to&list=PLMrJAkhIeNNQe1JXNvaFvURxGY4gE9k74)
+DRL and RL in general is a big field and there are lots of resources on the web. For an overview see: [Reinforcement Learning: Machine Learning Meets Control Theory](https://www.youtube.com/watch?v=0MNVhXEX9to&list=PLMrJAkhIeNNQe1JXNvaFvURxGY4gE9k74)
 
 also see: [Gymnasium](https://gymnasium.farama.org/) Gymnasium is an open source Python library for developing and comparing reinforcement learning algorithms by providing a standard API to communicate between learning algorithms and environments, as well as a standard set of environments compliant with that API.
 
