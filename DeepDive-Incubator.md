@@ -50,7 +50,7 @@ See also: [Gymnasium](https://gymnasium.farama.org/) Gymnasium is an open source
 1. Introduce a less dumb Agent that uses a simple momentum strategy in its decision of Buy, Sell and Hold
 1. Introduce an Agent using a Neural Network (probably an LTSM although there are other NN architectures) and see how it performs relative to 3. & 4.
    * This is the hard bit! There are lots of resources on the web in this space. Adapting them and refining them to work with large chunks of time-series data will be non trivial.
-   * I also think this it is important to ensure the backtest tool can run in the cloud (maybe using Google Colab or Docker) so it can maximise the use of GPUs and TPUs for training
+   * I also think this it is important to ensure the backtest tool can run in the cloud (maybe using Google Colab or Docker) so it can maximise the use of GPUs and TPUs for training across many days, months and years using multiple signals.
 1. Honestly evaluate if I have something, if not abandon the project.
 
 
