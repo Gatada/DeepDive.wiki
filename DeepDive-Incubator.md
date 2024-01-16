@@ -44,11 +44,11 @@ DRL and RL in general is a big field and there are lots of resources on the web.
 See also: [Gymnasium](https://gymnasium.farama.org/) Gymnasium is an open source Python library for developing and comparing reinforcement learning algorithms by providing a standard API to communicate between learning algorithms and environments, as well as a standard set of environments compliant with that API.
 
 ### Next Steps?
-1. Create a stock trading Environment that implements the Gymnasium API
+1. Create (or reuse?) a stock trading Environment that implements the Gymnasium API
 1. Create a dumb Agent that randomly trades a single asset within the environment to test out the environment and the performance criteria
 1. Create a dumb Agent that buys and holds and rebalances a 60/40 portfolio of assets within the environment
 1. Introduce a less dumb Agent that uses a simple momentum strategy in its decision of Buy, Sell and Hold
-1. Introduce an Agent using a Neural Network (probably an LTSM) and see how it performs relative to 3. & 4.
+1. Introduce an Agent using a Neural Network (probably an LTSM although a ) and see how it performs relative to 3. & 4 (hard - see [here](https://medium.com/@mervebdurna/nlp-with-deep-learning-neural-networks-rnns-lstms-and-gru-3de7289bb4f8))
 1. Ensure the backtest tool can run in the cloud (maybe using Google Colab) so it can maximise the use of GPUs and TPUs for training
 1. Honestly evaluate if I have something, if not abandon the project.
 
