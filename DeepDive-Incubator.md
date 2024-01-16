@@ -1,10 +1,8 @@
-# DeepDive Incubator
-
 This repo has been set up to explore some technology ideas among like minded individuals. It is hoped that by exploring these ideas collaboratively they are more likely to come to fruition either through direct contribution or simply through ideation or motivation through peer review. At this stage we are exploring through a single common repo. Below are some project summaries:
 
-## 1) Chess Board Layout Recognition Tool 
+# 1) Chess Board Layout Recognition Tool 
 
-## 2) Trading Portfolio Backtesting Tool with Deep Learning
+# 2) Trading Portfolio Backtesting Tool with Deep Learning
 
 ### Overview
 
