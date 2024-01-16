@@ -41,6 +41,6 @@ Another approach could be to use Reinforcement Learning. Where by one would buil
 
 The reward function would be the investment return over the investment time horizon but would also factor in the volatility of returns. The best portfolio is the one with a highest return but with the least amount of risk. If there is a pattern in the data over the investment window and we pick the right observation points then the Agent will gradually learn this pattern. DRL and RL in general is a big field and there are lots of resources on the web. For an overview see: [Your Tube Reinforcement Learning](https://www.youtube.com/watch?v=0MNVhXEX9to&list=PLMrJAkhIeNNQe1JXNvaFvURxGY4gE9k74)
 
-also see: [Gymnasium is an open source Python library for developing and comparing reinforcement learning algorithms by providing a standard API to communicate between learning algorithms and environments, as well as a standard set of environments compliant with that API.](https://github.com/Farama-Foundation/Gymnasium)
+also see: [Gymnasium](https://github.com/Farama-Foundation/Gymnasium) Gymnasium is an open source Python library for developing and comparing reinforcement learning algorithms by providing a standard API to communicate between learning algorithms and environments, as well as a standard set of environments compliant with that API.
 
  
