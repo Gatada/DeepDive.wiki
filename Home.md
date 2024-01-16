@@ -6,6 +6,8 @@ This repo has been set up to explore some technology ideas among like minded ind
 
 ## 2) Trading Portfolio Backtesting with Deep Learning
 
+### Overview
+
 Is it possible to outperform the market? My guess is not easily!
 
 Modern Portfolio Theory (MPT) was developed by Harry Markowitz in the 1950s and at its heart is the concept of maximising returns of an investment portfolio while minimising risk for a given level of return. Diversification is a key principle of MPT, and it takes advantage of the fact that different assets have varying degrees of correlation with each other. During an economic downturn assets that have negative correlations help to reduce the impact to the overall portfolio. An example of a portfolio strategy that attempts to achieve this is [The Golden Butterfly](https://portfoliocharts.com/2016/04/18/the-theory-behind-the-golden-butterfly/). This strategy achieves diversification in the portfolio by holding 5 types of uncorrelated assets including 20% Gold, hence the name.
