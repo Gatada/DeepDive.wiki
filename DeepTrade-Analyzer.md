@@ -1,10 +1,6 @@
-This repo has been set up to explore some technology ideas among like minded individuals. It is hoped that by exploring these ideas collaboratively they are more likely to come to fruition either through direct contribution or simply through ideation or motivation through peer review. At this stage we are exploring through a single common repo. Below are some project summaries:
+# Trading Portfolio Backtesting Tool with Deep Learning
 
-# 1) Chess Board Layout Recognition Tool 
-
-# 2) Trading Portfolio Backtesting Tool with Deep Learning
-
-### Overview
+## Overview
 
 Is it possible to outperform the market? My guess is not easily! I work in finance and have just completed an AI course. I have been self investing my savings through ISAs and SIPPs and my current strategy is to simply buy and hold a 60/40 portfolio. I would however like to see if I can outperform the market by building this backtest tool and then using it to make some investment decisions with a tiny subset of my ISA! The primary aim is not to loose too much money but also learn a lot in the process.
 
@@ -16,7 +12,7 @@ The Golden Butterfly as with the traditional 60/40 portfolio is an example of a 
  
 A momentum based strategy is an example of a dynamic strategy. It attempts to buy rising assets and sell falling ones at (or just after) their inflections using simple statistical momentum indicators. Would it be possible to substitute these simple momentum indicators with a next price prediction output from a Neural Network?
 
-### Long Short-Term Memory (LSTM)
+## Long Short-Term Memory (LSTM)
 A type of Neural Network that lends itself well to processing sequential data is a Long Short-Term Memory (LSTM). It’s a type of Recurrent Neural Networks (RNNs). They have an internal hidden state that enables them to maintain information about previous elements in the sequence, making them well-suited for tasks that involve time series data, natural language processing, and more.
 
 The word at position p+1 is a probabilistic function of words that preceded it, in a valid sentence.
@@ -31,7 +27,7 @@ The inputs to the function could also be extended to include historic moving ave
 
 It would be interesting to train an LSTM and embed it into a momentum based portfolio strategy and then backtest it to see if it can outperform traditional buy & hold strategies. I am somewhat sceptical that this will work given The Efficient Market Hypothesis, however I may learn quite a lot about Pytorch/TensorFlow while trying!
 
-### Deep Reinforcement Learning (DRL)
+## Deep Reinforcement Learning (DRL)
 
 Another approach could be to use Reinforcement Learning. Where by one would build an _Agent_ that performs _Actions_ in an _Environment_ through _Observations_ and receives _Rewards_ or _Penalties_ as the Agent navigates the environment.
 
@@ -43,7 +39,7 @@ DRL and RL in general is a big field and there are lots of resources on the web.
 
 See also: [Gymnasium](https://gymnasium.farama.org/) Gymnasium is an open source Python library for developing and comparing reinforcement learning algorithms by providing a standard API to communicate between learning algorithms and environments, as well as a standard set of environments compliant with that API.
 
-### Next Steps?
+## Next Steps?
 1. Create (or reuse?) a stock trading Environment that implements the Gymnasium API
 1. Create a dumb Agent that randomly trades a single asset within the environment to test out the environment and the performance criteria
 1. Create a dumb Agent that buys and holds and rebalances a 60/40 portfolio of assets within the environment
@@ -52,7 +48,3 @@ See also: [Gymnasium](https://gymnasium.farama.org/) Gymnasium is an open source
    * This is the hard bit! There are lots of resources on the web in this space. Adapting them and refining them to work with large chunks of time-series data will be non trivial.
    * I also think this it is important to ensure the backtest tool can run in the cloud (maybe using Google Colab or Docker) so it can maximise the use of GPUs and TPUs for training across many days, months and years using multiple signals.
 1. Honestly evaluate if I have something, if not abandon the project.
-
-
-
- 
